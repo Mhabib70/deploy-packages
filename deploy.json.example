@@ -1,0 +1,12 @@
+{
+  "ip": "80.91.208.240",
+  "username": "root",
+  "path": "/www/wwwroot/vodda",
+  "password": "CHANGE_ME_SSH_ROOT_PASSWORD",
+  "domains": {
+    "site": "vodda.ir",
+    "app": "app.vodda.ir",
+    "api": "api.vodda.ir",
+    "monafaseh": "monafeseh.ir"
+  }
+}
